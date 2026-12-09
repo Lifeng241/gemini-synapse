@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Synapse</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-gemini.css">
+  <script defer src="browser-cache.js"></script>
+  <link rel="modulepreload" href="context-builder.js">
+  <link rel="modulepreload" href="obsidian-export.js">
+  <link rel="modulepreload" href="store.js">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <aside id="map-recovery" class="status-message" hidden aria-label="地图恢复">
+    <span role="alert"></span>
+    <button type="button" data-retry>重试</button>
+    <button type="button" data-close aria-label="关闭" title="关闭">×</button>
+  </aside>
+</body>
+</html>
